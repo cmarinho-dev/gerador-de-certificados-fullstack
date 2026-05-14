@@ -1,16 +1,18 @@
- /* .navbar {
+.navbar {
   background-color: #fff;
-  padding: 1rem 2rem;
-  border-bottom:  1px solid #e2e8f0;
+  padding-block: 1rem;
+  padding-inline: 12px 26px;
+  border-bottom: 1px solid #e2e8f0;
 }
-*/
 
 .navbar-logo img {
   height: 40px;
 }
 
-.nav-link {
-  padding: 6px !important;
+@media (max-width: 920px) {
+  .navbar-logo {
+    padding-block: 32px;
+  }
 }
 
 .active {
@@ -24,9 +26,13 @@
 
 .nav-item {
   cursor: pointer;
-  margin-left: 18px !important;
+  gap: 6px;
 }
 
 .nav-item i {
   font-size: 20px;
+}
+
+.navbar-nav {
+  gap: 24px;
 }
