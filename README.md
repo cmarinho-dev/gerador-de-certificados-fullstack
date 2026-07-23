@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./logo.svg" alt="angular-certificate-generator Logo" width="300" />
+
 # Angular Certificate Generator
 
 [Demo Online](#demo-online) • [Instalação](#instalação) • [Scripts](#scripts) • [Tecnologias](#tecnologias)
