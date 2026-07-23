@@ -1,68 +1,51 @@
-# CertificateGenerator
+<div align="center">
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.3.
+# Angular Certificate Generator
 
-> [!NOTE]
-> Can you visit this website on [Netlify Deploy](https://cmarinho-certificate-generator.netlify.app/)
+![Language](https://img.shields.io/badge/Language-TypeScript-blue.svg?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg?style=flat-square)
 
-## Development server
+<img src="./logo.svg" alt="angular-certificate-generator Logo" width="300" />
 
-To start a local development server, run:
+</div>
 
-```bash
-ng serve
+---
+
+### Table of Contents
+- [Introduction](#introduction)
+- [Features](#features)
+- [Prerequisites](#prerequisites)
+- [Install](#install)
+- [Contribute](#contribute)
+
+# Introduction
+
+> Gere facilmente utilizando este projeto Angular
+
+**angular-certificate-generator** is a project built primarily with TypeScript.
+Key concepts: angular, bootstrap-5, typescript.
+
+It aims to provide a robust foundation and a great developer experience.
+
+# Features
+- 🚀 **Fast and Efficient:** Optimized for performance.
+- 🛠️ **Modern Tech Stack:** Built using TypeScript.
+- 📦 **Modular Design:** Easy to extend and maintain.
+
+# Prerequisites
+Make sure you have the following installed:
+- TypeScript environment
+- Git
+
+# Install
+
+Clone the repository and jump right in:
+
+```sh
+git clone https://github.com/cmarinho-dev/angular-certificate-generator
+cd angular-certificate-generator
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-
-
-## Comandos Importantes
-```bash
-ng generate @angular/core:cleanup-unused-imports
-```
+# Contribute
+Contributions, issues, and feature requests are welcome!
+Feel free to check the [issues page](https://github.com/cmarinho-dev/angular-certificate-generator/issues).
